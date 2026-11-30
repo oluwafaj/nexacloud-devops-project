@@ -22,7 +22,7 @@ steps:
 - uses: actions/checkout@v3
 - name: Deploy to environment
 env:
-DATABASE_URL: postgresql://stg-db.nexacloud.internal:5432/nexacloud_s
+DATABASE_URL: DATABASE_URL: ${{ secrets.DATABASE_URL_PRD }}
 run: |
 echo "Deploying with DATABASE_URL: $DATABASE_URL"
 # DEPRECATED? — Dev note: "this should read from secrets not be hardcoded
