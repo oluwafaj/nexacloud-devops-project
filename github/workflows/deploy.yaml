@@ -25,5 +25,5 @@ env:
 DATABASE_URL: postgresql://stg-db.nexacloud.internal:5432/nexacloud_s
 run: |
 echo "Deploying with DATABASE_URL: $DATABASE_URL"
-# DEPRECATED? — Dev note: "this should read from secrets not be hardc
+# DEPRECATED? — Dev note: "this should read from secrets not be hardcoded
 kubectl apply -f k8s/
